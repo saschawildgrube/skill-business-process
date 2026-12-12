@@ -1,0 +1,12 @@
+interface:
+  display_name: business process
+  short_description: Creates json and bpmn representations of a business process
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
